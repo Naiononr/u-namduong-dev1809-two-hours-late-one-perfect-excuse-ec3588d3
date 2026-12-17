@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Two Hours Late, One Perfect Excuse (make.fun).
+"""
+Batch: heartbeat 2026-12-17 07:21 WIB.Two Hours Late, One Perfect Excuse (make.fun).
 
 Writes ONE text (at most 180 characters, English, no trailing newline)
 to /output/entry.txt (or $OUTPUT_DIR/entry.txt, else ./output/entry.txt).
