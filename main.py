@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Revision one: coffee as tribute settles most treaties.
+# Revision two: under twenty-five words, boss-safe, awake now.
 # Two Hours Late, One Perfect Excuse — make.fun entry by @nai-one.
 # The program holds a small field of original candidate texts, grades
 # each one against the contest's published brief (required elements,
